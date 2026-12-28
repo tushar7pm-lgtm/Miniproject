@@ -6,7 +6,7 @@
   "observation_period": "Start/end dates and crop season",
   "label_definition": "How the crop label was assigned; state whether expert-verified",
   "independent_of_training_data": true,
-  "units": {
+  "units": {   
     "N": "REQUIRED: specify exact unit and soil sampling basis",
     "P": "REQUIRED: specify exact unit and soil sampling basis",
     "K": "REQUIRED: specify exact unit and soil sampling basis",
