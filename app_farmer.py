@@ -14,7 +14,7 @@ from evaluation.input_semantics import (
 )
 
 st.set_page_config(page_title="Crop Advisor", page_icon=None, layout="centered", initial_sidebar_state="auto")
-GREEN, ORANGE = "#1E9B47", "#FF8A00"
+GREEN, ORANGE = "#1E9B47", "#FF8A00"    
 BASE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(BASE)
 
