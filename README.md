@@ -8,7 +8,7 @@ voice-oriented interface with optional soil-card OCR.
 ## Features
 
 - Crop ranking from seven numeric inputs: N, P, K, temperature, humidity, pH,
-  and rainfall.
+  and rainfall.    
 - Optional Open-Meteo weather lookup with no API key.
 - Optional historical regional evidence from
   `data/regional/crop_yield.csv`.
